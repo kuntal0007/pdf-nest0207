@@ -1,0 +1,6 @@
+{
+  "name": "PDFNest - All-in-One PDF Tools",
+  "description": "A premium, modern, fast, and secure PDF tools suite. Compress, merge, split, rotate, delete pages, add watermarks, protect, and OCR PDFs entirely in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
